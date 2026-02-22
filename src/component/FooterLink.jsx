@@ -9,6 +9,7 @@ export default function FooterLink({ title, links }) {
           <li key={index}>
             <a
               href={link.href}
+              aria-label={link.text}
               className="text-neutral-400 hover:text-orange-500 transition-colors duration-300 text-sm font-medium"
             >
               {link.text}

@@ -63,13 +63,13 @@ function App() {
 
         {/* Desktop Buttons */}
         <div className="hidden lg:flex justify-center space-x-6 items-center">
-          <a href="/signin" className="py-2 px-3 border rounded-md hover:bg-white hover:text-black transition">Sign In</a>
-          <a href="/signup" className="bg-gradient-to-r from-orange-500 to-orange-800 py-2 px-3 rounded-md">Create an account</a>
+          <a href="/signin" aria-label="Sign In" className="py-2 px-3 border rounded-md hover:bg-white hover:text-black transition">Sign In</a>
+          <a href="/signup" aria-label="Create an account" className="bg-gradient-to-r from-orange-500 to-orange-800 py-2 px-3 rounded-md">Create an account</a>
         </div>
 
         {/* Mobile Menu Button */}
         <div className="lg:hidden flex flex-col justify-end">
-          <button onClick={() => setShow(!show)} className="z-50">
+          <button aria-label="Navigation Menu" onClick={() => setShow(!show)} className="z-50">
             {show ? <X /> : <Menu />}
           </button>
         </div>
@@ -84,8 +84,8 @@ function App() {
             ))}
           </ul>
           <div className="flex flex-col gap-5 w-full items-center">
-            <a href="/signin" className="py-2 px-6  border rounded-md w-40 text-center hover:bg-white hover:text-black transition">Sign In</a>
-            <a href="/signup" className="bg-gradient-to-r from-orange-500 to-orange-800 py-2 px-6 rounded-md text-center text-white">Create an account</a>
+            <a href="/signin" aria-label="Sign In" className="py-2 px-6  border rounded-md w-40 text-center hover:bg-white hover:text-black transition">Sign In</a>
+            <a href="/signup" aria-label="Create an account" className="bg-gradient-to-r from-orange-500 to-orange-800 py-2 px-6 rounded-md text-center text-white">Create an account</a>
           </div>
         </div>
       </nav>
