@@ -24,7 +24,7 @@
 1. تحميل المشروع:
 
 ```bash
-git clone https://github.com/AbdullahAbuZaid04/VirtualR.git
+git clone https://github.com/abdullahmabuzaid/VirtualR.git
 ```
 
 2. تثبيت المكتبات:
